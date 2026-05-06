@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>about me</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+
+<header class="header">
+  <img src="girl.gif" class="bg-img">
+
+  <div class="header-content">
+    <h1>Lya</h1>
+    <p>I'm just a kid who likes coding</p>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="left">
+    <h2>Hi, I'm <span>Lya</span></h2>
+    <p>A 17-year-old Computer and Network Engineering (TJKT) student with a strong interest in coding and web development. Despite the challenges, she is determined to keep learning and aims to become a professional web developer in the future.</p>
+
+    <a href="https://wa.me/6285272752304" target="_blank">
+      <button>Contact</button>
+    </a>
+  </div>
+
+  <div class="right">
+    <div class="card-img">
+      <img src="foto-2.jpeg.jpeg">
+    </div>
+  </div>
+</section>
+
+<section class="accordion">
+
+<div class="item" onclick="toggle(this)">
+  <h3>👤 Basic Info</h3>
+  <div class="content">Amelya | 12 September 2008 | TJKT</div>
+</div>
+
+<div class="item" onclick="toggle(this)">
+  <h3>🎓 Timeline</h3>
+  <div class="content">SDN 51 PKU → SMPN 4 PKU → SMKN 1 PKU</div>
+</div>
+
+<div class="item" onclick="toggle(this)">
+  <h3>🏆 Achievements</h3>
+  <div class="content">I’m kinda embarrassed, but you can come check it out yourself.</div>
+</div>
+
+<div class="item" onclick="toggle(this)">
+  <h3>💻 Skills</h3>
+  <div class="content">
+    HTML<div class="bar"><span style="width:80%"></span></div>
+    CSS<div class="bar"><span style="width:70%"></span></div>
+    JS<div class="bar"><span style="width:40%"></span></div>
+    Networking<div class="bar"><span style="width:60%"></span></div>
+  </div>
+</div>
+
+</section>
+
+<section class="bottom">
+
+<div class="social">
+  <h3>Contact & Info</h3>
+  <a>📍 Pekanbaru, Riau</a>
+ 
+ <a href="https://www.tiktok.com/@lyaaa_keyyy" target="_blank">📱 TikTok</a>
+
+<a href="https://www.instagram.com/a_me_llll" target="_blank">📸 Instagram</a>
+
+<a href="https://wa.me/6285272752304" target="_blank">💬 WhatsApp</a>
+
+<a href="mailto:amelyarahmasari12@gmail.com">📧 Gmail</a>
+</div>
+
+<div class="middle">
+  <h3>Now Playing 🎧</h3>
+
+  <p class="quote">
+    "Why are the fast always told to slow down, instead of the slow being pushed to catch up?”
+  <p class="quote">
+    "Still learning, still growing."
+  </p>
+</div>
+
+<div class="player">
+
+<img id="cover">
+
+<h3 id="title"></h3>
+<p id="artist"></p>
+
+<audio id="audio"></audio>
+
+<input type="range" id="progress" value="0">
+
+<div class="controls">
+  <button onclick="prev()">⏮</button>
+  <button onclick="playPause()" id="playBtn">▶</button>
+  <button onclick="next()">⏭</button>
+</div>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
